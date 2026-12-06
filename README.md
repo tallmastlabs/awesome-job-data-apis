@@ -27,6 +27,10 @@ Most tech companies host their careers page on an ATS that exposes a public JSON
 | Recruitee | `https://{slug}.recruitee.com/api/offers/` | Popular in Europe. |
 | Breezy HR | `https://{slug}.breezy.hr/json` | Small and mid-size companies. |
 | Workable | `https://apply.workable.com/api/v1/widget/accounts/{slug}` | Widget feed; rate-limited, go slow. |
+| Teamtailor | `https://{slug}.teamtailor.com/jobs.rss` | RSS with locations, department and remote status; companies on a custom careers domain serve the same `/jobs.rss` there. |
+| Rippling | `https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs` | JSON; the slug is the one in `ats.rippling.com/{slug}/jobs`. |
+| Pinpoint | `https://{slug}.pinpointhq.com/postings.json` | JSON. |
+| Homerun | `https://feed.homerun.co/{slug}` | JSON feed. |
 
 **Finding which ATS a company uses** is the hard part. The [Company ATS Detector](https://apify.com/mistlike_potato/company-ats-detector) looks up 34,000+ companies, and a free sample is in [job-board-starter](https://github.com/prostyropor-star/job-board-starter). The full list is available as a CSV/Excel dataset: [Company Careers Directory](https://prostyropor.gumroad.com/l/jxsju).
 
@@ -61,6 +65,7 @@ Most tech companies host their careers page on an ATS that exposes a public JSON
 ## Ready-made scrapers and datasets
 
 - [Career Site Jobs Scraper](https://apify.com/mistlike_potato/career-site-jobs-scraper): jobs from 34,000+ company boards on Greenhouse, Lever, Ashby, SmartRecruiters and more in one run, with an "only new jobs" mode.
+- [ATS Jobs API](https://apify.com/rentley/jobs-feed): one format for Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Teamtailor and other company boards, with salary, tech stack and years of experience parsed from each post. Per-platform endpoint guides: [rentleyai.com/jobs-api](https://rentleyai.com/jobs-api/).
 - [Remote Jobs Aggregator](https://apify.com/mistlike_potato/remote-jobs-aggregator): Remote OK, We Work Remotely, Himalayas and Remotive merged and deduplicated, with attribution fields.
 - [job-board-starter](https://github.com/prostyropor-star/job-board-starter): minimal Node script that turns job data into a static job board page.
 
